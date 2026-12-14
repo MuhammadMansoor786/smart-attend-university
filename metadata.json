@@ -1,0 +1,6 @@
+{
+  "name": "SmartAttend University",
+  "description": "Offline-First AI University Attendance System with group photo face recognition, live liveness kiosk, and 75% compliance tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

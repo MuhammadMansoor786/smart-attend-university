@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+numpy
+opencv-python
+insightface
+onnxruntime
+fpdf2
+PyMySQL>=1.1.1,<2
+python-dotenv>=1.0,<2

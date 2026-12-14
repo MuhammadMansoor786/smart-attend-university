@@ -1,0 +1,10 @@
+﻿node_modules/
+dist/
+.env
+backend/.env
+backend/.venv/
+__pycache__/
+*.pyc
+backend/local_offline.db*
+backend/dataset/
+backend/embeddings_cache.pkl
